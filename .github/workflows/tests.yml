@@ -1,0 +1,22 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions: {contents: read}
+jobs:
+  font:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: '3.13'}
+      - run: pip install fonttools==4.69.1 brotli uharfbuzz
+      - run: python tests/check.py fonts/RackKufi-Regular.ttf
+      - name: The file in the repository is what the sources build
+        run: |
+          python src/build.py built
+          python -c "
+          from fontTools.ttLib import TTFont
+          a, b = TTFont('fonts/RackKufi-Regular.ttf'), TTFont('built/RackKufi-Regular.ttf')
+          same = [t for t in a.keys() if t not in ('GlyphOrder', 'head') and a.getTableData(t) != b.getTableData(t)]
+          raise SystemExit('differs: ' + ', '.join(same) if same else 0)"

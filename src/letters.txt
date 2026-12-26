@@ -1,0 +1,235 @@
+# One letter per line: name, then its strokes. The unit is one cell, a stroke is two cells thick, y counts from the baseline.
+#   Vx,y,h   upright of height h      Hx,y,w   bar of width w      Rx,y,w,h  any block
+#   Sx,y,n   slant rising to the right over n rows, from an upright at x to an upright at x+n+1
+#   Bx,y,n   slant falling to the right, from an upright at x (above row y) to an upright at x+n+1
+#   sx,y,n and bx,y,n   the same slants without the uprights    Tx,y,k  one half cell, k = 0 ◢  1 ◣  2 ◤  3 ◥
+#   !L  sharp corners on the left edge, !A  all corners sharp   !R  short bends round too
+A V0,0,11 V6,0,11 H0,9,8 H0,3,8
+B V0,0,11 H0,9,7 V5,5,6 H0,5,8 V6,0,7 H0,0,8 !L
+C V0,0,11 H0,9,8 V6,7,4 H0,0,8 V6,0,4
+D V0,0,11 V6,0,11 H0,9,8 H0,0,8 !L
+E V0,0,11 H0,9,7 H0,5,6 H0,0,7 !L
+F V0,0,11 H0,9,7 H0,5,6 !L
+G V0,0,11 H0,9,8 V6,8,3 H0,0,8 V6,0,6 H4,4,4
+H V0,0,11 V6,0,11 H0,5,8
+I V0,0,11
+J V5,0,11 H0,0,7 V0,0,4
+K V0,0,11 H0,5,5 S3,6,2 V6,8,3 B3,6,2 V6,0,4
+L V0,0,11 H0,0,7 !L
+M V0,0,11 V4,2,9 V8,0,11 H0,9,10
+N V0,0,11 V6,0,11 B0,8,5
+O V0,0,11 V6,0,11 H0,9,8 H0,0,8
+P V0,0,11 H0,9,8 V6,4,7 H0,4,8 !L
+Q V0,0,11 V6,0,11 H0,9,8 H0,0,8 V4,-2,5
+R V0,0,11 H0,9,8 V6,5,6 H0,5,8 B3,5,2 V6,0,3 !L
+S H0,9,8 V6,8,3 V0,5,6 H0,5,8 V6,0,7 H0,0,8 V0,0,3
+T H0,9,8 V3,0,11
+U V0,0,11 V6,0,11 H0,0,8
+V V0,4,7 B0,4,2 V3,0,2 S3,2,2 V6,4,7
+W V0,0,11 V4,0,9 V8,0,11 H0,0,10
+X V0,0,3 V6,0,3 V0,8,3 V6,8,3 S0,3,5 B0,8,5
+Y V0,7,4 V6,7,4 B0,7,2 S3,5,2 V3,0,5
+Z H0,9,8 V6,8,3 S0,3,5 V0,0,3 H0,0,8
+a H1,6,6 V5,0,8 H0,3,7 V0,0,5 H0,0,7
+b V0,0,11 H0,6,7 V5,0,8 H0,0,7
+c V0,0,8 H0,6,6 H0,0,6
+d V5,0,11 H0,6,7 V0,0,8 H0,0,7
+e V0,0,8 H0,6,7 V5,3,5 H0,3,7 H0,0,7
+f V1,0,11 H1,9,4 H0,6,5
+g V5,-3,11 H0,6,7 V0,0,8 H0,0,7 H0,-3,7
+h V0,0,11 H0,6,7 V5,0,8
+i V0,0,8 H0,9,2
+j V2,-3,11 H0,-3,4 H2,9,2
+k V0,0,11 H0,3,4 S2,4,2 V5,6,2 B2,4,2 V5,0,2
+l V0,0,11 H0,0,4
+m V0,0,8 H0,6,10 V4,0,8 V8,0,8
+n V0,0,8 H0,6,7 V5,0,8
+o V0,0,8 V5,0,8 H0,6,7 H0,0,7
+p V0,-3,11 H0,6,7 V5,0,8 H0,0,7
+q V5,-3,11 H0,6,7 V0,0,8 H0,0,7
+r V0,0,8 H0,6,5
+s H0,6,7 V0,3,5 H0,3,7 V5,0,5 H0,0,7
+t V1,0,11 H0,6,5 H1,0,4
+u V0,0,8 V5,0,8 H0,0,7
+v V0,4,4 B0,4,2 V3,0,2 S3,2,2 V6,4,4
+w V0,0,8 V4,0,8 V8,0,8 H0,0,10
+x V0,0,2 V5,0,2 V0,6,2 V5,6,2 S0,2,4 B0,6,4
+y V0,0,8 V5,-3,11 H0,0,7 H0,-3,7
+z H0,6,7 S0,2,4 H0,0,7
+zero V0,0,11 V6,0,11 H0,9,8 H0,0,8 V3,4,3
+one V2,0,11 H0,9,3 H0,0,6
+two H0,9,8 V0,8,3 V6,5,6 H0,5,8 V0,0,7 H0,0,8
+three H0,9,8 V6,0,11 H2,5,6 H0,0,8
+four V0,3,8 H0,3,8 V5,0,11
+five H0,9,8 V0,5,6 H0,5,8 V6,0,7 H0,0,8 !L
+six H0,9,8 V0,0,11 H0,5,8 V6,0,7 H0,0,8
+seven H0,9,8 V6,7,4 S3,5,2 V3,0,5
+eight V0,0,11 V6,0,11 H0,9,8 H0,5,8 H0,0,8
+nine V6,0,11 H0,9,8 V0,4,7 H0,4,8 H0,0,8
+period R0,0,2,2
+comma R0,0,2,2 R0,-1,1,1 T1,-1,2 T0,-2,2
+colon R0,0,2,2 R0,5,2,2
+semicolon R0,5,2,2 R0,0,2,2 R0,-1,1,1 T1,-1,2 T0,-2,2
+exclam R0,0,2,2 V0,3,8
+question H0,9,8 V6,5,6 H3,5,5 V3,3,4 R3,0,2,2
+exclamdown R0,6,2,2 V0,-3,8
+questiondown H0,-3,8 V0,-3,6 H0,1,5 V3,1,4 R3,6,2,2
+quotesingle V0,8,3
+quotedbl V0,8,3 V4,8,3
+grave b0,11,2
+hyphen H0,4,5
+endash H0,4,8
+emdash H0,4,14
+underscore H0,-3,8
+parenleft V0,-2,14 H0,10,4 H0,-2,4
+parenright V2,-2,14 H0,10,4 H0,-2,4
+bracketleft V0,-2,14 H0,10,4 H0,-2,4 !A
+bracketright V2,-2,14 H0,10,4 H0,-2,4 !A
+braceleft V2,-2,6 V2,6,6 H0,4,4 H2,10,3 H2,-2,3
+braceright V1,-2,6 V1,6,6 H1,4,4 H0,10,3 H0,-2,3
+slash V0,-1,3 S0,2,5 V6,7,5
+backslash V0,7,5 B0,7,5 V6,-1,3
+bar V0,-3,16
+brokenbar V0,-3,7 V0,6,7
+plus H0,4,8 V3,1,8
+minus H0,4,8
+equal H0,6,8 H0,2,8
+ampersand V1,5,6 V5,5,6 H1,9,6 V0,0,6 V5,0,6 H0,4,9 H0,0,9
+percent R0,8,3,3 R7,0,3,3 V0,0,2 S0,2,7 V8,9,2
+numbersign V2,0,11 V7,0,11 H0,7,11 H0,2,11
+at V0,-2,13 H0,9,12 V10,1,10 H4,1,8 V4,1,6 H4,5,8 H0,-2,11
+dollar H0,9,8 V0,5,6 H0,5,8 V6,0,7 H0,0,8 V3,-2,3 V3,10,3
+asciicircum s0,8,2 b3,10,2
+asciitilde R0,4,5,2 R4,3,5,2 T5,5,1 T3,3,3
+less s0,5,4 b0,5,4
+greater b0,9,4 s0,1,4
+Euro V1,0,11 H1,9,7 H1,0,7 R0,6,6,1 R0,4,6,1
+sterling V1,0,11 H1,9,6 H0,4,6 H0,0,8
+yen V0,8,3 V6,8,3 B0,8,2 S3,6,2 V3,0,6 R1,4,6,1 R1,2,6,1
+cent V0,1,8 H0,7,6 H0,1,6 V3,-1,12
+degree R0,7,4,1 R0,10,4,1 R0,7,1,4 R3,7,1,4
+section H0,9,7 V0,6,5 H0,6,7 V5,2,6 H0,3,7 V0,3,4 H0,0,7 V5,0,4
+bullet R0,3,4,4
+periodcentered R0,4,2,2
+quoteleft R0,7,2,2 R1,9,1,1 T0,9,0 T1,10,0
+quoteright R0,9,2,2 R0,8,1,1 T1,8,2 T0,7,2
+quotedblleft R0,7,2,2 R1,9,1,1 T0,9,0 T1,10,0 R3,7,2,2 R4,9,1,1 T3,9,0 T4,10,0
+quotedblright R0,9,2,2 R0,8,1,1 T1,8,2 T0,7,2 R3,9,2,2 R3,8,1,1 T4,8,2 T3,7,2
+quotesinglbase R0,0,2,2 R0,-1,1,1 T1,-1,2 T0,-2,2
+quotedblbase R0,0,2,2 R0,-1,1,1 T1,-1,2 T0,-2,2 R3,0,2,2 R3,-1,1,1 T4,-1,2 T3,-2,2
+ellipsis R0,0,2,2 R4,0,2,2 R8,0,2,2
+multiply V0,2,1 V5,2,1 V0,7,1 V5,7,1 S0,3,4 B0,7,4
+divide H0,4,8 R3,7,2,2 R3,1,2,2
+AE V0,0,11 H0,9,13 V6,0,11 H0,3,8 H6,5,6 H6,0,7
+ae H1,6,11 V5,0,8 H0,3,12 V0,0,5 H0,0,12 V10,3,5
+OE V0,0,11 H0,9,13 V6,0,11 H6,5,6 H0,0,13
+oe V0,0,8 H0,6,12 V5,0,8 H5,3,7 H0,0,12 V10,3,5
+germandbls V0,0,11 H0,9,7 V5,5,6 H3,5,5 V6,0,7 H3,0,5
+dotlessi V0,0,8
+dotlessj V2,-3,11 H0,-3,4
+Eth V1,0,11 V7,0,11 H1,9,8 H1,0,8 H0,5,5 !L
+eth V5,0,11 H3,8,6 H0,5,7 V0,0,7 H0,0,7
+Thorn V0,0,11 H0,7,8 V6,2,7 H0,2,8 !L
+thorn V0,-3,14 H0,6,7 V5,0,8 H0,0,7
+mu V0,-3,11 V5,0,8 H0,0,7
+paragraph H0,9,9 V0,5,6 H0,5,5 V3,0,11 V7,0,11
+plusminus H0,6,8 V3,3,8 H0,0,8
+logicalnot H0,5,8 V6,2,5
+currency H1,7,6 H1,3,6 V1,3,6 V5,3,6 R0,2,1,1 R7,2,1,1 R0,9,1,1 R7,9,1,1
+macron R0,9,5,1
+# --- Arabic skeletons. .i initial, .m medial, .f final
+alef V0,0,11
+alef.f V0,0,11 H0,0,4
+alefshort V0,0,9
+alefshort.f V0,0,9 H0,0,4
+beh V0,0,6 V14,0,6 H0,0,16
+beh.i V3,0,6 H0,0,5
+beh.m V2,0,6 H0,0,6
+behwide.m V3,0,6 H0,0,8
+beh.f V0,0,6 H0,0,17
+noon V0,-4,8 V8,-4,10 H0,-4,10
+noon.f V0,-4,8 V8,-4,6 H0,-4,10 H8,0,5
+yeh V0,-4,6 H0,-4,11 V9,-4,6 H4,0,7 V4,0,6 H4,4,6
+yeh.f V0,-4,6 H0,-4,11 V9,-4,6 H9,0,5
+hah H0,4,8 S0,0,4 V0,-6,6 H0,-6,9
+hah.i H0,4,5 B3,4,3 H0,0,9
+hah.m H0,4,5 B3,4,3 H0,0,11
+hah.f H0,4,8 S0,0,4 V0,-6,6 H0,-6,9 H2,0,10
+dal H0,0,8 V6,0,4 B3,6,2 V3,6,1
+dal.f H0,0,11 V6,0,4 B3,6,2 V3,6,1
+reh V5,-4,9 H0,-4,7
+reh.f V5,-4,6 H0,-4,7 H5,0,5
+seen V0,-4,8 H0,-4,10 V8,-4,9 V12,0,5 V16,0,5 H8,0,10
+seen.i H0,0,12 V2,0,5 V6,0,5 V10,0,5
+seen.m H0,0,14 V2,0,5 V6,0,5 V10,0,5
+seen.f V0,-4,8 H0,-4,10 V8,-4,9 V12,0,5 V16,0,5 H8,0,13
+sad V0,-4,8 H0,-4,10 V8,-4,9 H8,0,14 V12,0,6 H12,4,10 V20,0,6
+sad.i H0,0,16 V2,0,5 V6,0,6 H6,4,10 V14,0,6
+sad.m H0,0,18 V2,0,5 V6,0,6 H6,4,10 V14,0,6
+sad.f V0,-4,8 H0,-4,10 V8,-4,9 H8,0,17 V12,0,6 H12,4,10 V20,0,6
+tah H0,0,13 V2,0,11 H2,4,11 V11,0,6
+tah.i H0,0,13 V2,0,11 H2,4,11 V11,0,6
+tah.m H0,0,15 V2,0,11 H2,4,11 V11,0,6
+tah.f H0,0,15 V2,0,11 H2,4,11 V11,0,6
+ain H2,6,6 V2,2,6 H0,2,8 V0,-6,10 H0,-6,9
+ain.i V2,0,6 H2,4,7 H0,0,10
+ain.m H1,5,10 B1,5,3 S5,2,3 V5,0,2 H0,0,12
+ain.f H1,5,10 B1,5,3 S5,2,3 V5,0,2 H0,0,13 V0,-6,8 H0,-6,10
+feh V0,0,6 H0,0,16 V14,0,9 V10,3,6 H10,7,6 H10,3,6
+feh.i H0,0,8 V6,0,9 V2,3,6 H2,7,6 H2,3,6
+feh.m H0,0,10 V2,0,6 V6,0,6 H2,4,6
+feh.f V0,0,6 H0,0,18 V10,0,6 V14,0,6 H10,4,6
+qaf V0,-4,8 H0,-4,12 V10,-4,10 V6,0,6 H6,4,6 H6,0,6
+qaf.f V0,-4,8 H0,-4,12 V10,-4,10 V6,0,6 H6,4,6 H6,0,9
+kaf V0,0,6 V12,0,11 H0,0,14
+kaf.f V0,0,6 V12,0,11 H0,0,16
+kaf.i H0,0,13 V11,0,6 H2,4,11 S2,6,4 V7,10,1
+kaf.m H0,0,15 V11,0,6 H2,4,11 S2,6,4 V7,10,1
+keheh V0,0,6 H0,0,19 V17,0,6 H8,4,11 S8,6,4 V13,10,1
+keheh.f V0,0,6 H0,0,21 V17,0,6 H8,4,11 S8,6,4 V13,10,1
+gaf V0,0,6 H0,0,19 V17,0,6 H8,4,11 S8,6,4 V13,10,1 s8,11,3
+gaf.f V0,0,6 H0,0,21 V17,0,6 H8,4,11 S8,6,4 V13,10,1 s8,11,3
+gaf.i H0,0,13 V11,0,6 H2,4,11 S2,6,4 V7,10,1 s2,11,3
+gaf.m H0,0,15 V11,0,6 H2,4,11 S2,6,4 V7,10,1 s2,11,3
+lam V0,-4,8 V8,-4,15 H0,-4,10
+lam.i V3,0,11 H0,0,5
+lam.m V2,0,11 H0,0,6
+lam.f V0,-4,8 V8,-4,15 H0,-4,10 H8,0,5
+meem V0,-5,7 H0,0,10 V4,0,6 V8,0,6 H4,4,6
+meem.i H0,0,8 V2,0,6 V6,0,6 H2,4,6
+meem.m H0,0,3 H7,0,3 V2,-2,6 V6,-2,6 H2,2,6 H2,-2,6 !R
+meem.f V0,-5,7 H0,0,12 V4,0,6 V8,0,6 H4,4,6
+heh V0,0,7 V6,0,7 H0,5,8 H0,0,8
+heh.i V2,0,8 V8,0,8 H2,6,8 H2,3,8 H0,0,10
+heh.m H0,0,14 V3,-4,10 V9,-4,10 H3,4,8 H3,-4,8
+heh.f V0,0,8 H0,6,8 V6,0,8 H0,0,11
+waw V5,-4,10 V1,0,6 H1,4,6 H1,0,6 H0,-4,7
+waw.f V5,-4,10 V1,0,6 H1,4,6 H1,0,9 H0,-4,7
+lamalef V0,6,5 B0,6,3 V4,0,3 H4,0,6 V8,0,11
+lamalef.f V0,6,5 B0,6,3 V4,0,3 H4,0,9 V8,0,11
+hamza V2,0,6 H2,4,5 H0,0,8
+tatweel H0,0,6
+wasla H0,0,10 V8,0,5 H5,3,5 V5,0,5
+d1 R0,0,2,2
+d2 R0,0,2,2 R4,0,2,2
+d3 R0,0,2,2 R4,0,2,2 R2,3,2,2
+d3low R0,3,2,2 R4,3,2,2 R2,0,2,2
+madda V0,0,3 H0,1,5 H3,0,5 V6,0,3
+fatha V0,0,1 S0,1,4 V5,5,1
+damma V3,2,5 V0,2,5 H0,5,5 H0,2,5 V3,-1,4 H0,-1,5
+shadda V0,0,5 V4,0,5 V8,0,5 H0,0,10
+sukun V0,0,6 V4,0,6 H0,4,6 H0,0,6
+alefabove V0,0,6
+n0 R0,3,3,3
+n1 V0,0,11
+n2 V0,0,11 H0,5,7 V5,5,6
+n3 V0,0,11 H0,5,10 V4,5,6 V8,5,6
+n4 H0,9,7 V0,5,6 H0,5,6 V0,0,7 H0,0,7
+n5 V0,0,9 V6,0,9 H0,7,8 H0,0,8
+n6 V5,0,11 H0,9,7
+n7 V0,5,6 V6,5,6 B0,5,2 S3,3,2 V3,0,3
+n8 V0,0,6 V6,0,6 S0,6,2 B3,8,2 V3,8,3
+n9 V5,0,11 H0,9,7 V0,5,6 H0,5,7
+arcomma R0,0,2,2 R1,2,1,1 T0,2,0 T1,3,0
+arsemicolon R0,0,2,2 R0,3,2,2 R1,5,1,1 T0,5,0 T1,6,0
+arquestion H0,9,8 V0,5,6 H0,5,5 V3,3,4 R3,0,2,2
